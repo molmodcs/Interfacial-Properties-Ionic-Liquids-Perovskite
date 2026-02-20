@@ -1,0 +1,35 @@
+; Topology generated using OBGMX.
+
+[ moleculetype ]
+; Name       nrexcl
+PER              3
+
+[ atoms ]
+; nr type  resnr    residue    atom     cgnr    charge       mass 
+1          hx       1   PER     H       1     0.156    1.0079
+2          hx       1   PER     H       2     0.156    1.0079
+3          hn       1   PER     H       3     0.344    1.0079
+4          hn       1   PER     H       4     0.344    1.0079
+5          hn       1   PER     H       5     0.344    1.0079
+6          hx       1   PER     H       6     0.156    1.0079
+7          Pb       1   PER     Pb      7     2.000   207.2000
+8          c3       1   PER     C       8    -0.160   12.0107
+9          I        1   PER     I       9    -1.000   126.9045
+10         I        1   PER     I       10   -1.000   126.9045
+11         I        1   PER     I       11   -1.000   126.9045
+12         nz       1   PER     N       12   -0.340   14.0067
+
+[ bonds ]
+; found 4 unique bond terms
+; [0] 	 hn   nz         1        0.1033  308779.2000
+; [1] 	 hx   c3         1        0.1091  284324.1600
+; [2] 	 c3   nz         1        0.1499  245684.4800
+8      2       1     0.1091  284324.1600 ; C1    H2     type 1
+8      1       1     0.1091  284324.1600 ; C1    H1     type 1
+8      6       1     0.1091  284324.1600 ; C1    H6     type 1
+8      12      1     0.1499  245684.4800 ; C1    N1     type 2
+3      12      1     0.1033  308779.2000 ; H3    N1     type 0
+5      12      1     0.1033  308779.2000 ; H5    N1     type 0
+4      12      1     0.1033  308779.2000 ; H4    N1     type 0
+
+

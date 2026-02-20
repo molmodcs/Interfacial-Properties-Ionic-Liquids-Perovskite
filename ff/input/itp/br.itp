@@ -1,0 +1,7 @@
+[ moleculetype ]
+; name       nrexcl
+Br                3
+
+[ atoms ]
+;  nr   type  resnr  residu  atom   cgnr    charge
+    1   Br        1  Br      Br        1   -1.000000

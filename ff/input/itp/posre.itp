@@ -1,0 +1,16 @@
+; position restraints for PEROVSKITE
+
+[ position_restraints ]
+;  i funct       fcx        fcy        fcz
+   1    1      1e+4      1e+4      1e+4
+   2    1      1e+4      1e+4      1e+4
+   3    1      1e+4      1e+4      1e+4
+   4    1      1e+4      1e+4      1e+4
+   5    1      1e+4      1e+4      1e+4
+   6    1      1e+4      1e+4      1e+4
+   7    1      1e+5      1e+5      1e+5
+   8    1      1e+4      1e+4      1e+4
+   9    1      1e+5      1e+5      1e+5
+  10    1      1e+5      1e+5      1e+5
+  11    1      1e+5      1e+5      1e+5
+  12    1      1e+4      1e+4      1e+4
